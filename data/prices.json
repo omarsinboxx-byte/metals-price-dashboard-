@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-07T23:58:24Z",
+  "updated_utc": "2026-12-08T10:46:25Z",
   "sample": false,
   "metals": [
     "gold",
@@ -12,23 +12,23 @@
       "name": "JM Bullion",
       "url": "https://www.jmbullion.com",
       "ok": true,
-      "updated_utc": "2026-12-07T23:58:24Z",
+      "updated_utc": "2026-12-08T10:46:25Z",
       "prices": {
         "gold": {
-          "ask": 3793.19,
-          "change": 5.35
+          "ask": 3789.86,
+          "change": 2.02
         },
         "silver": {
-          "ask": 46.14,
-          "change": 0.44
+          "ask": 46.28,
+          "change": 0.58
         },
         "platinum": {
-          "ask": 1383.6,
-          "change": 0.15
+          "ask": 1374.0,
+          "change": null
         },
         "palladium": {
-          "ask": 981.42,
-          "change": 0.51
+          "ask": 967.9,
+          "change": null
         }
       }
     },
@@ -36,23 +36,23 @@
       "name": "APMEX",
       "url": "https://www.apmex.com",
       "ok": true,
-      "updated_utc": "2026-12-07T23:58:25Z",
+      "updated_utc": "2026-12-08T10:46:25Z",
       "prices": {
         "gold": {
-          "ask": 3798.2,
-          "change": 1.9
+          "ask": 3795.2,
+          "change": 4.9
         },
         "silver": {
-          "ask": 46.17,
-          "change": 0.12
+          "ask": 46.31,
+          "change": 0.26
         },
         "platinum": {
-          "ask": 1389.0,
-          "change": 0.8
+          "ask": 1371.5,
+          "change": 18.3
         },
         "palladium": {
-          "ask": 993.9,
-          "change": 1.8
+          "ask": 980.3,
+          "change": 11.8
         }
       }
     },
@@ -84,19 +84,19 @@
       "name": "SD Bullion",
       "url": "https://sdbullion.com",
       "ok": true,
-      "updated_utc": "2026-12-07T23:58:52Z",
+      "updated_utc": "2026-12-08T10:46:30Z",
       "prices": {
         "gold": {
-          "ask": 3790.05,
-          "change": -1.54
+          "ask": 3787.3,
+          "change": -4.3
         },
         "silver": {
-          "ask": 46.03,
-          "change": 0.18
+          "ask": 46.18,
+          "change": 0.33
         },
         "platinum": {
-          "ask": 1382.6,
-          "change": -0.35
+          "ask": 1373.0,
+          "change": -9.95
         }
       }
     }
