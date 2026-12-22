@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22T01:13:35Z",
+  "updated_utc": "2026-12-22T07:49:43Z",
   "sample": false,
   "metals": [
     "gold",
@@ -84,19 +84,19 @@
       "name": "SD Bullion",
       "url": "https://sdbullion.com",
       "ok": true,
-      "updated_utc": "2026-12-22T01:13:40Z",
+      "updated_utc": "2026-12-22T07:49:48Z",
       "prices": {
         "gold": {
-          "ask": 3621.74,
-          "change": -7.48
+          "ask": 3607.5,
+          "change": -21.72
         },
         "silver": {
-          "ask": 42.46,
-          "change": -0.19
+          "ask": 41.92,
+          "change": -0.72
         },
         "platinum": {
-          "ask": 1334.5,
-          "change": 2.85
+          "ask": 1324.6,
+          "change": -7.05
         }
       }
     }
