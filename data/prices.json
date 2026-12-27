@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26T23:26:45Z",
+  "updated_utc": "2026-12-27T02:45:14Z",
   "sample": false,
   "metals": [
     "gold",
@@ -12,7 +12,7 @@
       "name": "JM Bullion",
       "url": "https://www.jmbullion.com",
       "ok": true,
-      "updated_utc": "2026-12-26T23:26:45Z",
+      "updated_utc": "2026-12-27T02:45:14Z",
       "prices": {
         "gold": {
           "ask": 3650.3,
@@ -36,7 +36,7 @@
       "name": "APMEX",
       "url": "https://www.apmex.com",
       "ok": true,
-      "updated_utc": "2026-12-26T23:26:46Z",
+      "updated_utc": "2026-12-27T02:45:15Z",
       "prices": {
         "gold": {
           "ask": 3652.0,
@@ -84,7 +84,7 @@
       "name": "SD Bullion",
       "url": "https://sdbullion.com",
       "ok": true,
-      "updated_utc": "2026-12-26T23:26:50Z",
+      "updated_utc": "2026-12-27T02:45:19Z",
       "prices": {
         "gold": {
           "ask": 3647.8,
